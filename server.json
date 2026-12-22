@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.frankqr/qr-codes",
+  "title": "FrankQR",
+  "description": "Free static QR codes as PNG or SVG, a QR link expiry check and print size calculator. No account.",
+  "version": "1.2.0",
+  "websiteUrl": "https://frankqr.com/api/",
+  "icons": [{ "src": "https://frankqr.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://frankqr.com/mcp" }]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "frankqr",
+  "version": "1.2.0",
+  "description": "Make static QR codes as PNG or SVG, check whether a QR link depends on a redirect service that can stop working, and get the right print size.",
+  "mcpServers": {
+    "frankqr": {
+      "type": "http",
+      "url": "https://frankqr.com/mcp"
+    }
+  }
+}

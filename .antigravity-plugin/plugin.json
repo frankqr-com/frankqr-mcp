@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "FrankQR",
+  "name": "frankqr",
+  "version": "1.2.0",
+  "description": "Make static QR codes as PNG or SVG, check whether a QR link depends on a redirect service that can stop working, and get the right print size.",
+  "author": {
+    "name": "FrankQR",
+    "email": "hello@frankqr.com",
+    "url": "https://frankqr.com"
+  },
+  "homepage": "https://frankqr.com/api/",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Make a dark green QR code with round dots for https://example.com/menu",
+    "My old flyer has a QR code that opens https://qrco.de/abc123. Could it stop working?",
+    "How big should a QR code be on a poster that people scan from 1.5 meters away?"
+  ],
+  "repository": "https://github.com/frankqr-com/frankqr-mcp",
+  "license": "MIT",
+  "keywords": [
+    "qr",
+    "qr-code",
+    "print",
+    "design"
+  ]
+}

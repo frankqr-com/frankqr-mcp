@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frankqr": {
+      "type": "http",
+      "url": "https://frankqr.com/mcp"
+    }
+  }
+}
