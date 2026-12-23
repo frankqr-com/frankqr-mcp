@@ -11,11 +11,9 @@ This repository holds only the description and the client settings. The server r
 
 ## Tools
 
-| Tool | What it does |
-| --- | --- |
-| `generate_static_qr` | Makes a static QR code as PNG or SVG from a link or text of up to 1,000 characters. You can set the size, margin, colors, error correction, six module shapes and the look of the corner squares. |
-| `check_qr_expiry_risk` | Compares the domain of a decoded link with a list of known dynamic QR and short-link services. It does not open the link. A domain that is not on the list is reported as unknown, not as safe. |
-| `calculate_qr_print_size` | Gives the smallest recommended print size in millimeters, inches and pixels from the scanning distance. |
+- **`generate_static_qr`**: Makes a static QR code as PNG or SVG from a link or text of up to 1,000 characters. You can set the size, margin, colors, error correction, six module shapes and the look of the corner squares.
+- **`check_qr_expiry_risk`**: Compares the domain of a decoded link with a list of known dynamic QR and short-link services. It does not open the link. A domain that is not on the list is reported as unknown, not as safe.
+- **`calculate_qr_print_size`**: Gives the smallest recommended print size in millimeters, inches and pixels from the scanning distance.
 
 All three tools are read-only.
 
