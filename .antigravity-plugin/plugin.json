@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "displayName": "FrankQR",
   "name": "frankqr",
-  "version": "1.2.0",
-  "description": "Make static QR codes as PNG or SVG, check whether a QR link depends on a redirect service that can stop working, and get the right print size.",
+  "version": "1.4.0",
+  "description": "Make static QR codes with a logo and caption, one by one or in batches, check whether a QR link may stop working, get the print size, and change the links of editable codes you bought on FrankQR.",
   "author": {
     "name": "FrankQR",
     "email": "hello@frankqr.com",
@@ -12,9 +12,9 @@
   "homepage": "https://frankqr.com/api/",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Make a dark green QR code with round dots for https://example.com/menu",
-    "My old flyer has a QR code that opens https://qrco.de/abc123. Could it stop working?",
-    "How big should a QR code be on a poster that people scan from 1.5 meters away?"
+    "Make a dark green QR code with round dots and the caption Scan me for https://example.com/menu",
+    "Make QR codes for tables 1 to 6. Each one opens https://example.com/?table= and the table number.",
+    "My old flyer has a QR code that opens https://qrco.de/abc123. Could it stop working?"
   ],
   "repository": "https://github.com/frankqr-com/frankqr-mcp",
   "license": "MIT",
